@@ -1,0 +1,54 @@
+{
+  "name": "game-accessibility-checker",
+  "version": "1.0.0",
+  "description": "Static game accessibility checks for CI: WCAG contrast, colorblind distinguishability, flashing risk, subtitle reading speed, text size, remappable input, and RTL readiness.",
+  "type": "commonjs",
+  "main": "src/index.cjs",
+  "module": "src/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs",
+      "default": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "game-accessibility-checker": "bin/game-accessibility-checker.cjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/game-accessibility-checker.cjs demo"
+  },
+  "keywords": [
+    "game",
+    "accessibility",
+    "a11y",
+    "wcag",
+    "colorblind",
+    "ci",
+    "gamedev",
+    "rtl",
+    "subtitles"
+  ],
+  "author": "6afe",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/6afe/game-accessibility-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/6afe/game-accessibility-checker/issues"
+  },
+  "homepage": "https://github.com/6afe/game-accessibility-checker#readme"
+}
